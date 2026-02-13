@@ -1,0 +1,89 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    height:100vh;
+    gap: 20px;
+
+}
+
+.grid>*{
+    border: solid 1px black;
+    border-radius: 15px;
+    box-shadow: 8px 8px 8px blue;
+}
+
+header{
+    grid-area: header;
+}
+footer{
+    grid-area: footer;
+}
+section#produtos{
+    grid-area: produtos;
+}
+section#servicos{
+    grid-area: servicos;
+}
+nav{
+    grid-area: nav;
+}
+aside{
+    grid-area: publicidade;
+}
+
+/* #grade {
+    display: grid;
+    grid-template-areas:
+    "nav header header"
+    "nav produtos publicidade"
+    "nav servicos publicidade"
+    "nav footer footer";
+    grid-template-rows: 100px 1fr 1fr 75px;
+    grid-template-columns: 20% auto 15%;
+    height: 100vh;
+    gap: 10px;
+}
+
+#grade>*{
+    border: solid 1px red;
+    border-radius: 15px;
+    background-color: yellow;
+} */
+
+div#azul-petroleo{
+    grid-area: azul-petroleo;
+    background-color: darkblue;
+}
+div#marrom{
+    grid-area: marrom;
+    background-color: brown;
+}
+div#verde{
+    grid-area: verde;
+    background-color: green;
+}
+div#azul{
+    grid-area: azul;
+    background-color: blue;
+}
+div#laranja{
+    grid-area: laranja;
+    background-color: orange;
+}
+div#rosa{
+    grid-area: rosa;
+    background-color: pink;
+}
+
+#grade {
+    display:grid;
+    grid-template-areas:
+    "verde azul azul"
+    "verde laranja azul-petroleo"
+    "rosa laranja marrom";
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 2fr 2fr 1fr;
+    height: 100vh;
+    gap: 10px;
+}
